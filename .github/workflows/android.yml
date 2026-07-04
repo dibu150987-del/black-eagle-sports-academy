@@ -17,10 +17,10 @@ jobs:
         with:
           channel: "stable"
       - run: flutter pub get
-        working-directory: your_app_folder
+        working-directory: black_eagle_app
       - run: flutter build apk --release
-        working-directory: your_app_folder
+        working-directory: black_eagle_app
       - uses: actions/upload-artifact@v4
         with:
           name: app-release
-          path: your_app_folder/build/app/outputs/flutter-apk/app-release.apk
+          path: black_eagle_app/build/app/outputs/flutter-apk/app-release.apk
